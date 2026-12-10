@@ -1,0 +1,12 @@
+{
+  "slug": "fort-worth-audit",
+  "nodeId": "fort-worth-audit",
+  "title": "Fort Worth spending audit",
+  "shortLabel": "Fort Worth audit",
+  "question": "Where does Fort Worth's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-fort-worth-audit",
+  "benchmarkToolsSha": null
+}
